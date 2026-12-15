@@ -1,0 +1,493 @@
+{
+  "patients": [
+    {
+      "id": "me",
+      "name": "Ana Ramos",
+      "initials": "AR",
+      "age": 34,
+      "hc": "HC-DEMO-001",
+      "doc": "DEMO-001",
+      "birth": "18/05/1992",
+      "email": "ana@example.test",
+      "sede": "Independencia",
+      "diagnosis": {
+        "name": "Hipertensión arterial",
+        "status": "En seguimiento",
+        "date": "01 dic. 2026"
+      },
+      "allergies": "Sin alergias registradas",
+      "coverage": "Particular"
+    }
+  ],
+  "specialties": [
+    {
+      "id": "mg",
+      "name": "Medicina general",
+      "desc": "Consulta y seguimiento",
+      "price": 80
+    },
+    {
+      "id": "card",
+      "name": "Cardiología",
+      "desc": "Evaluación cardiovascular",
+      "price": 120
+    },
+    {
+      "id": "neumo",
+      "name": "Neumología",
+      "desc": "Evaluación respiratoria",
+      "price": 110,
+      "example": true
+    }
+  ],
+  "doctors": [
+    {
+      "id": "d1",
+      "name": "Dr. Diego Salazar",
+      "spec": "mg",
+      "sede": "Independencia",
+      "modes": [
+        "Presencial",
+        "Virtual"
+      ]
+    },
+    {
+      "id": "d4",
+      "name": "Dra. Carmen Ríos",
+      "spec": "mg",
+      "sede": "San Miguel",
+      "modes": [
+        "Presencial"
+      ],
+      "example": true
+    },
+    {
+      "id": "d2",
+      "name": "Dra. Lucía Torres",
+      "spec": "card",
+      "sede": "San Miguel",
+      "modes": [
+        "Virtual",
+        "Presencial"
+      ]
+    },
+    {
+      "id": "d5",
+      "name": "Dr. Andrés Quispe",
+      "spec": "card",
+      "sede": "Independencia",
+      "modes": [
+        "Presencial"
+      ],
+      "example": true
+    },
+    {
+      "id": "d3",
+      "name": "Dr. Martín Vega",
+      "spec": "neumo",
+      "sede": "Independencia",
+      "modes": [
+        "Presencial",
+        "Virtual"
+      ],
+      "example": true
+    }
+  ],
+  "slots": [
+    {
+      "id": 9,
+      "day": 9,
+      "times": [
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "taken": [
+        "08:00",
+        "09:30"
+      ]
+    },
+    {
+      "id": 10,
+      "day": 10,
+      "times": [
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "taken": [
+        "08:30",
+        "11:00",
+        "14:30"
+      ]
+    },
+    {
+      "id": 11,
+      "day": 11,
+      "times": [
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "taken": [
+        "10:00"
+      ]
+    },
+    {
+      "id": 15,
+      "day": 15,
+      "times": [
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "taken": [
+        "08:00",
+        "15:00"
+      ]
+    },
+    {
+      "id": 16,
+      "day": 16,
+      "times": [
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "taken": [
+        "09:00"
+      ]
+    },
+    {
+      "id": 17,
+      "day": 17,
+      "times": [
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "taken": []
+    },
+    {
+      "id": 22,
+      "day": 22,
+      "times": [
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "taken": []
+    },
+    {
+      "id": 23,
+      "day": 23,
+      "times": [
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "taken": []
+    },
+    {
+      "id": 29,
+      "day": 29,
+      "times": [
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "taken": []
+    },
+    {
+      "id": 30,
+      "day": 30,
+      "times": [
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30"
+      ],
+      "taken": []
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a1",
+      "spec": "Medicina general",
+      "doctor": "Dr. Diego Salazar",
+      "day": 10,
+      "dateLabel": "10 dic.",
+      "time": "10:00",
+      "mode": "Presencial",
+      "sede": "Independencia",
+      "status": "Confirmada",
+      "price": 80,
+      "paid": false
+    },
+    {
+      "id": "a2",
+      "spec": "Cardiología",
+      "doctor": "Dra. Lucía Torres",
+      "day": 15,
+      "dateLabel": "15 dic.",
+      "time": "16:00",
+      "mode": "Virtual",
+      "sede": "San Miguel",
+      "status": "Solicitada",
+      "price": 120,
+      "paid": true,
+      "note": "Pago cubierto (ejemplo)"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "B001-000011",
+      "concept": "Consulta general",
+      "date": "01 dic. 2026",
+      "amount": 80
+    }
+  ],
+  "labs": [
+    {
+      "id": 1,
+      "name": "Hemograma completo",
+      "date": "02 dic. 2026",
+      "requestedBy": "Dr. Diego Salazar",
+      "sede": "Independencia",
+      "params": [
+        {
+          "key": "hb",
+          "name": "Hemoglobina",
+          "unit": "g/dL",
+          "value": 13.8,
+          "display": "13.8",
+          "ref": "12.0–16.0",
+          "min": 12,
+          "max": 16,
+          "history": [
+            {
+              "d": "15 oct.",
+              "v": 12.9
+            },
+            {
+              "d": "10 nov.",
+              "v": 13.2
+            },
+            {
+              "d": "01 dic.",
+              "v": 13.5
+            },
+            {
+              "d": "02 dic.",
+              "v": 13.8
+            }
+          ]
+        },
+        {
+          "key": "leu",
+          "name": "Leucocitos",
+          "unit": "/µL",
+          "value": 7200,
+          "display": "7,200",
+          "ref": "4,000–11,000",
+          "min": 4000,
+          "max": 11000,
+          "history": [
+            {
+              "d": "15 oct.",
+              "v": 6800
+            },
+            {
+              "d": "10 nov.",
+              "v": 7500
+            },
+            {
+              "d": "01 dic.",
+              "v": 7000
+            },
+            {
+              "d": "02 dic.",
+              "v": 7200
+            }
+          ]
+        },
+        {
+          "key": "plq",
+          "name": "Plaquetas",
+          "unit": "/µL",
+          "value": 282000,
+          "display": "282,000",
+          "ref": "150,000–450,000",
+          "min": 150000,
+          "max": 450000,
+          "history": [
+            {
+              "d": "15 oct.",
+              "v": 265000
+            },
+            {
+              "d": "10 nov.",
+              "v": 270000
+            },
+            {
+              "d": "01 dic.",
+              "v": 276000
+            },
+            {
+              "d": "02 dic.",
+              "v": 282000
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "rx1",
+      "drug": "Losartán",
+      "dose": "50 mg",
+      "freq": "Cada 24 h",
+      "duration": "Según receta",
+      "doctor": "Dr. Diego Salazar",
+      "date": "01 dic. 2026",
+      "time": "08:00"
+    }
+  ],
+  "documents": [
+    {
+      "id": 1,
+      "name": "Informe de consulta",
+      "date": "01 dic. 2026",
+      "type": "Informe médico"
+    },
+    {
+      "id": 2,
+      "name": "Hemograma completo",
+      "date": "02 dic. 2026",
+      "type": "Laboratorio"
+    },
+    {
+      "id": 3,
+      "name": "Radiografía de tórax",
+      "date": "03 dic. 2026",
+      "type": "Imagenología"
+    },
+    {
+      "id": 4,
+      "name": "Receta médica",
+      "date": "01 dic. 2026",
+      "type": "Prescripción"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "title": "Confirmación de cita",
+      "sub": "8 dic. 2026 · Medicina general",
+      "unread": true
+    },
+    {
+      "id": "n2",
+      "title": "Nuevo resultado disponible",
+      "sub": "2 dic. 2026 · Hemograma completo",
+      "unread": true
+    },
+    {
+      "id": "n3",
+      "title": "Próximo control",
+      "sub": "22 dic. 2026 · Plan de seguimiento",
+      "unread": false
+    }
+  ],
+  "payments": []
+}
